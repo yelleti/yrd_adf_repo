@@ -6,9 +6,6 @@
 			"type": "LinkedServiceReference"
 		},
 		"parameters": {
-			"DirectoryPath": {
-				"type": "string"
-			},
 			"folder": {
 				"type": "string"
 			},
