@@ -6,10 +6,13 @@
 			"type": "LinkedServiceReference"
 		},
 		"parameters": {
-			"container": {
+			"DirectoryPath": {
 				"type": "string"
 			},
 			"folder": {
+				"type": "string"
+			},
+			"container": {
 				"type": "string"
 			}
 		},
@@ -18,7 +21,10 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"folderPath": "neon_postgres/hospitals/test_folder",
+				"folderPath": {
+					"value": "@dataset().folder",
+					"type": "Expression"
+				},
 				"fileSystem": {
 					"value": "@dataset().container",
 					"type": "Expression"
